@@ -15,18 +15,10 @@
 <br/>
 
 <div align="center">
-  <img src="assets/sec-about-en.svg" alt="About Me" width="100%" />
-</div>
-
-<div align="center">
   <img src="assets/about-card-en.svg" alt="About Stanislav" width="100%" />
 </div>
 
 <br/>
-
-<div align="center">
-  <img src="assets/sec-stack-en.svg" alt="Tech Stack & Tools" width="100%" />
-</div>
 
 <div align="center">
   <img src="assets/stack-card-en.svg" alt="Tech Stack" width="100%" />
@@ -61,6 +53,7 @@
   <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbsoluteWeakness&layout=compact&hide_border=false&bg_color=090b10&title_color=f3f6fb&text_color=cbd5e1&border_color=262c3a" alt="Top Languages" />
 </div>
 
+<br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=AbsoluteWeakness&background=090b10&border=262c3a&ring=c93b3b&fire=c93b3b&currStreakNum=f3f6fb&sideNums=f3f6fb&currStreakLabel=c93b3b&sideLabels=cbd5e1&dates=8b949e" alt="GitHub Streak" />

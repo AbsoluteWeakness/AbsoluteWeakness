@@ -15,18 +15,10 @@
 <br/>
 
 <div align="center">
-  <img src="assets/sec-about-ru.svg" alt="О себе" width="100%" />
-</div>
-
-<div align="center">
   <img src="assets/about-card-ru.svg" alt="О Станиславе" width="100%" />
 </div>
 
 <br/>
-
-<div align="center">
-  <img src="assets/sec-stack-ru.svg" alt="Стек и инструменты" width="100%" />
-</div>
 
 <div align="center">
   <img src="assets/stack-card-ru.svg" alt="Стек технологий" width="100%" />
@@ -60,6 +52,8 @@
   <img height="155" src="https://github-readme-stats.vercel.app/api?username=AbsoluteWeakness&show_icons=true&hide_border=false&bg_color=090b10&title_color=f3f6fb&text_color=cbd5e1&icon_color=c93b3b&border_color=262c3a&rank_icon=github&locale=ru" alt="GitHub Stats" />
   <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbsoluteWeakness&layout=compact&hide_border=false&bg_color=090b10&title_color=f3f6fb&text_color=cbd5e1&border_color=262c3a&locale=ru" alt="Top Languages" />
 </div>
+
+<br/>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=AbsoluteWeakness&background=090b10&border=262c3a&ring=c93b3b&fire=c93b3b&currStreakNum=f3f6fb&sideNums=f3f6fb&currStreakLabel=c93b3b&sideLabels=cbd5e1&dates=8b949e&locale=ru" alt="GitHub Streak" />
