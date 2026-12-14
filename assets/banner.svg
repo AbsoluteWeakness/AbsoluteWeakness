@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Stanislav — AbsoluteWeakness">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1017"/>
+      <stop offset="100%" stop-color="#151923"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d64045" stop-opacity="0.35"/>
+      <stop offset="70%" stop-color="#d64045" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#d64045" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fujiGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e2433"/>
+      <stop offset="100%" stop-color="#0d1017"/>
+    </linearGradient>
+    <linearGradient id="mistGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1017" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#1c2230" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0d1017" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.75; }
+      50% { transform: translateY(6px) rotate(8deg); opacity: 0.95; }
+    }
+    @keyframes floatSoft {
+      0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0.55; }
+      50% { transform: translateY(-5px) rotate(-10deg); opacity: 0.85; }
+    }
+    .petal-1 { animation: floatSlow 7s ease-in-out infinite; transform-origin: 540px 70px; }
+    .petal-2 { animation: floatSoft 9s ease-in-out infinite; transform-origin: 615px 52px; }
+    .petal-3 { animation: floatSlow 8s ease-in-out 1.5s infinite; transform-origin: 790px 85px; }
+    .title { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-weight: 700; font-size: 46px; fill: #f0f3f8; letter-spacing: -0.5px; }
+    .handle { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 16px; fill: #8b949e; letter-spacing: 0.5px; }
+    .jp-sub { font-family: 'Hiragino Sans', 'Yu Gothic', 'Noto Sans JP', sans-serif; font-size: 13px; fill: #d64045; letter-spacing: 2.5px; font-weight: 500; }
+    .kanji-stamp { font-family: 'Hiragino Mincho ProN', 'Yu Mincho', serif; font-size: 15px; fill: #f0f3f8; font-weight: 600; }
+    .en-sub { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 14px; fill: #7d8590; letter-spacing: 0.3px; }
+  </style>
+
+  <!-- Card Background -->
+  <rect x="0.5" y="0.5" width="899" height="259" rx="16" fill="url(#bg)" stroke="#232936" stroke-width="1"/>
+
+  <!-- Subtle Japanese Grid / Ma Space Accent -->
+  <line x1="64" y1="54" x2="64" y2="206" stroke="#232936" stroke-width="1"/>
+
+  <!-- Sun Glow & Red Sun (Hinomaru) -->
+  <circle cx="670" cy="122" r="115" fill="url(#sunGlow)"/>
+  <circle cx="670" cy="122" r="58" fill="#c93b3b" opacity="0.92"/>
+
+  <!-- Minimalist Mt. Fuji Silhouette -->
+  <path d="M 480 259 L 615 142 Q 645 118 670 118 Q 695 118 725 142 L 860 259 Z" fill="url(#fujiGrad)"/>
+  <!-- Snow Cap -->
+  <path d="M 634 128 Q 652 118 670 118 Q 688 118 706 128 L 716 138 L 696 134 L 683 144 L 670 135 L 656 144 L 644 134 L 624 138 Z" fill="#e6edf3" opacity="0.88"/>
+
+  <!-- Mist Band -->
+  <rect x="440" y="210" width="440" height="14" rx="7" fill="url(#mistGrad)"/>
+
+  <!-- Minimalist Torii Silhouette in Distance -->
+  <g transform="translate(532, 186)" opacity="0.65">
+    <path d="M 0 0 Q 18 3 36 0 L 34 3 Q 18 5 2 3 Z" fill="#c93b3b"/>
+    <rect x="4" y="6" width="28" height="2" fill="#c93b3b"/>
+    <rect x="8" y="2" width="2.5" height="20" fill="#c93b3b"/>
+    <rect x="25.5" y="2" width="2.5" height="20" fill="#c93b3b"/>
+  </g>
+
+  <!-- Floating Sakura Petals (Subtle) -->
+  <path class="petal-1" d="M 540 70 C 544 63, 551 64, 549 71 C 547 76, 541 75, 540 70 Z" fill="#f2b5c4"/>
+  <path class="petal-2" d="M 615 52 C 618 46, 624 47, 622 53 C 620 57, 616 56, 615 52 Z" fill="#f2b5c4"/>
+  <path class="petal-3" d="M 790 85 C 794 79, 800 81, 798 87 C 796 91, 791 89, 790 85 Z" fill="#f2b5c4"/>
+
+  <!-- Left Typography -->
+  <text x="90" y="76" class="jp-sub">静寂とコード · SIMPLICITY IN CODE</text>
+  <text x="88" y="132" class="title">Stanislav</text>
+  <text x="90" y="164" class="handle">@AbsoluteWeakness</text>
+
+  <!-- Hanko Stamp (Red Seal) -->
+  <g transform="translate(90, 184)">
+    <rect x="0" y="0" width="24" height="24" rx="4" fill="#c93b3b"/>
+    <text x="12" y="17" text-anchor="middle" class="kanji-stamp">道</text>
+    <text x="34" y="16" class="en-sub">Building clean tools &amp; minimal software</text>
+  </g>
+</svg>
