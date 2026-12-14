@@ -20,15 +20,12 @@
     <rect x="0" y="0" width="900" height="64" fill="#090b10" fill-opacity="0.38"/>
   </g>
   <rect x="0.5" y="0.5" width="899" height="314" rx="14" fill="none" stroke="#262c3a" stroke-width="1"/>
-
-  <!-- Integrated Header -->
   <rect x="18" y="16" width="32" height="32" rx="6" fill="#c93b3b"/>
   <text x="34" y="38" text-anchor="middle" font-family="'Hiragino Mincho ProN', 'Yu Mincho', serif" font-size="17" font-weight="700" fill="#f3f6fb">二</text>
   <text x="64" y="31" class="hdr-title">СТЕК И ИНСТРУМЕНТЫ</text>
   <text x="64" y="48" class="hdr-sub">Языки · Облако · Окружение</text>
   <circle cx="872" cy="32" r="3" fill="#c93b3b" opacity="0.9"/>
   <line x1="18" y1="64" x2="882" y2="64" stroke="#262c3a" stroke-width="1"/>
-
   <text x="36" y="98" class="cat">ЯЗЫКИ</text>
   <g transform="translate(36, 110)">
     <rect x="0" y="0" width="72" height="30" rx="8" fill="#0d1017" fill-opacity="0.82" stroke="#2d3548" stroke-width="1"/>
@@ -71,14 +68,14 @@
     <text x="27" y="19.5" class="pill">Cloudflare Workers</text>
   </g>
   <g transform="translate(324, 184)">
+    <rect x="0" y="0" width="74" height="30" rx="8" fill="#0d1017" fill-opacity="0.82" stroke="#2d3548" stroke-width="1"/>
+    <circle cx="15" cy="15" r="4" fill="#0ea5e9"/>
+    <text x="27" y="19.5" class="pill">MySQL</text>
+  </g>
+  <g transform="translate(408, 184)">
     <rect x="0" y="0" width="114" height="30" rx="8" fill="#0d1017" fill-opacity="0.82" stroke="#2d3548" stroke-width="1"/>
     <circle cx="15" cy="15" r="4" fill="#3b82f6"/>
     <text x="27" y="19.5" class="pill">PostgreSQL</text>
-  </g>
-  <g transform="translate(448, 184)">
-    <rect x="0" y="0" width="82" height="30" rx="8" fill="#0d1017" fill-opacity="0.82" stroke="#2d3548" stroke-width="1"/>
-    <circle cx="15" cy="15" r="4" fill="#94a3b8"/>
-    <text x="27" y="19.5" class="pill">SQLite</text>
   </g><text x="36" y="246" class="cat">ИНСТРУМЕНТЫ И ОКРУЖЕНИЕ</text>
   <g transform="translate(36, 258)">
     <rect x="0" y="0" width="82" height="30" rx="8" fill="#0d1017" fill-opacity="0.82" stroke="#2d3548" stroke-width="1"/>
