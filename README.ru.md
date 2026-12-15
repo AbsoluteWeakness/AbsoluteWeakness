@@ -37,8 +37,8 @@
   <a href="https://github.com/AbsoluteWeakness/TripApp">
     <img width="32%" src="assets/proj-tripapp-ru.svg" alt="TripApp" />
   </a>
-  <a href="https://github.com/AbsoluteWeakness/change-value1">
-    <img width="32%" src="assets/proj-changevalue-ru.svg" alt="change-value1" />
+  <a href="https://github.com/AbsoluteWeakness/currency-converter">
+    <img width="32%" src="assets/proj-changevalue-ru.svg" alt="currency-converter" />
   </a>
 </div>
 
